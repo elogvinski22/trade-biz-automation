@@ -53,7 +53,7 @@ def create_lead(lead: LeadRequest):
     result = handle_new_lead(lead.model_dump())
 
     if not result["sms_sent"]:
-        raise HTTPException(status_code=500, detail="SMS delivery failed")
+        raise HTTPException(status_code=500, detail=f"SMS delivery failed: {result.get('error')}")
 
     return LeadResponse(
         success=True,

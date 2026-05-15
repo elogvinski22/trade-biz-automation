@@ -9,7 +9,7 @@ SYSTEM_PROMPT = """You write SMS responses on behalf of small trade businesses (
 Your job: write a short, warm, professional text to a homeowner who just submitted a job request.
 
 Rules:
-- 160 characters MAX (one SMS)
+- 160 characters MAX (one SMS) — count carefully, this is a hard limit
 - Sound human, not robotic or sales-y
 - Confirm you got their request
 - Set expectation: someone will follow up soon with a quote or call

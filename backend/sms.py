@@ -23,8 +23,8 @@ def send_sms(to: str, body: str) -> dict:
             os.environ["TWILIO_AUTH_TOKEN"],
         )
         message = twilio.messages.create(
-            to=to,
-            from_=os.environ["TWILIO_PHONE_NUMBER"],
+            to=f"whatsapp:{to}",
+            from_="whatsapp:+14155238886",
             body=body,
         )
         return {"success": True, "sid": message.sid}
